@@ -144,7 +144,7 @@ Skills placed in `~/.qwen/skills/` are available across **every** Qwen Code sess
 
 ```bash
 # Clone the repository
-git clone https://github.com/fonte-aperta/awesome-agent-skills.git
+git clone https://github.com/KhaledMahfouz5/awesome-agent-skills.git
 
 # Copy all skills to the global directory
 cp -r awesome-agent-skills/* ~/.qwen/skills/
@@ -186,7 +186,7 @@ GitHub Copilot supports the open **Agent Skills** standard. Skills are auto-disc
 
 ```bash
 # Clone the repository
-git clone https://github.com/fonte-aperta/awesome-agent-skills.git
+git clone https://github.com/KhaledMahfouz5/awesome-agent-skills.git
 
 # Copy all skills to the global Copilot skills directory
 cp -r awesome-agent-skills/* ~/.copilot/skills/
@@ -251,7 +251,7 @@ Want everything at once?
 
 ```bash
 # Qwen Code — Global
-git clone https://github.com/fonte-aperta/awesome-agent-skills.git
+git clone https://github.com/KhaledMahfouz5/awesome-agent-skills.git
 cp -r awesome-agent-skills/* ~/.qwen/skills/
 
 # GitHub Copilot — Global
